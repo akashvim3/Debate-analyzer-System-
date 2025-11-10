@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AI Debate Analyzer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Debate Analyzer</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="analyzer.html">Analyzer</a></li>
+                    <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-secondary">
+                        <i class="fas fa-user"></i> Profile
+                    </button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard -->
+    <section class="dashboard-section">
+        <div class="container-fluid">
+            <div class="dashboard-header">
+                <div>
+                    <h1>Welcome back, User!</h1>
+                    <p>Here's your debate analysis overview</p>
+                </div>
+                <button class="btn btn-primary" onclick="window.location.href='analyzer.html'">
+                    <i class="fas fa-plus"></i> New Analysis
+                </button>
+            </div>
+
+            <!-- Stats Cards -->
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(99, 102, 241, 0.2);">
+                        <i class="fas fa-chart-line" style="color: #6366f1;"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="totalAnalyses">0</h3>
+                        <p>Total Analyses</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(16, 185, 129, 0.2);">
+                        <i class="fas fa-calendar-week" style="color: #10b981;"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="thisWeek">0</h3>
+                        <p>This Week</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(245, 158, 11, 0.2);">
+                        <i class="fas fa-exclamation-triangle" style="color: #f59e0b;"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="fallaciesDetected">0</h3>
+                        <p>Fallacies Found</p>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: rgba(236, 72, 153, 0.2);">
+                        <i class="fas fa-star" style="color: #ec4899;"></i>
+                    </div>
+                    <div class="stat-info">
+                        <h3 id="avgScore">0%</h3>
+                        <p>Avg Quality Score</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Content -->
+            <div class="dashboard-content">
+                <!-- Recent Analyses -->
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-history"></i> Recent Analyses</h3>
+                        <a href="results.html" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                    <div class="recent-analyses" id="recentAnalyses">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-bolt"></i> Quick Actions</h3>
+                    </div>
+                    <div class="quick-actions-grid">
+                        <button class="quick-action-btn" onclick="window.location.href='analyzer.html'">
+                            <i class="fas fa-plus-circle"></i>
+                            <span>New Analysis</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="window.location.href='results.html'">
+                            <i class="fas fa-folder-open"></i>
+                            <span>View Results</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="window.location.href='tutorials.html'">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Tutorials</span>
+                        </button>
+                        <button class="quick-action-btn" onclick="window.location.href='help.html'">
+                            <i class="fas fa-life-ring"></i>
+                            <span>Get Help</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Activity Chart -->
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-chart-bar"></i> Analysis Activity</h3>
+                        <label for="activityPeriod"></label><select id="activityPeriod">
+                            <option value="7">Last 7 days</option>
+                            <option value="30">Last 30 days</option>
+                            <option value="90">Last 3 months</option>
+                        </select>
+                    </div>
+                    <div class="activity-chart">
+                        <canvas id="activityChart" width="400" height="200"></canvas>
+                    </div>
+                </div>
+
+                <!-- Top Fallacies -->
+                <div class="dashboard-card">
+                    <div class="card-header">
+                        <h3><i class="fas fa-list-ol"></i> Most Common Fallacies</h3>
+                    </div>
+                    <div class="fallacy-list" id="topFallacies">
+                        <!-- Will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Debate Analyzer</span>
+                    </div>
+                    <p>Advanced AI technology for comprehensive debate analysis.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI Debate Analyzer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+    <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

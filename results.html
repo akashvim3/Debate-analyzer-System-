@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Results - AI Debate Analyzer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Debate Analyzer</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="analyzer.html">Analyzer</a></li>
+                    <li><a href="results.html" class="active">Results</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-secondary">Sign In</button>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Analysis Results</h1>
+            <p>Browse previous debate analysis results and comparisons</p>
+        </div>
+    </section>
+
+    <!-- Results Dashboard -->
+    <section class="results-dashboard">
+        <div class="container">
+            <div class="dashboard-controls">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <label for="searchInput"></label><input type="text" placeholder="Search analyses..." id="searchInput">
+                </div>
+                <div class="filter-controls">
+                    <label for="dateFilter"></label><select id="dateFilter">
+                        <option value="all">All Time</option>
+                        <option value="today">Today</option>
+                        <option value="week">This Week</option>
+                        <option value="month">This Month</option>
+                    </select>
+                    <label for="typeFilter"></label><select id="typeFilter">
+                        <option value="all">All Types</option>
+                        <option value="political">Political</option>
+                        <option value="academic">Academic</option>
+                        <option value="business">Business</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Results Grid -->
+            <div class="results-grid">
+                <div class="result-card">
+                    <div class="result-header">
+                        <h3>Presidential Debate Analysis</h3>
+                        <span class="result-date">Oct 10, 2025</span>
+                    </div>
+                    <div class="result-stats">
+                        <div class="stat">
+                            <span class="stat-label">Tone</span>
+                            <span class="stat-value aggressive">Aggressive</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Bias</span>
+                            <span class="stat-value moderate">Moderate</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Fallacies</span>
+                            <span class="stat-value high">7 Found</span>
+                        </div>
+                    </div>
+                    <div class="result-summary">
+                        <p>Analysis revealed multiple ad hominem attacks and strong political bias with aggressive tone throughout the debate.</p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-download"></i> Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-header">
+                        <h3>Economic Policy Discussion</h3>
+                        <span class="result-date">Oct 8, 2025</span>
+                    </div>
+                    <div class="result-stats">
+                        <div class="stat">
+                            <span class="stat-label">Tone</span>
+                            <span class="stat-value neutral">Neutral</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Bias</span>
+                            <span class="stat-value low">Low</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Fallacies</span>
+                            <span class="stat-value moderate">3 Found</span>
+                        </div>
+                    </div>
+                    <div class="result-summary">
+                        <p>Well-structured debate with minimal bias. Few instances of hasty generalization detected in economic projections.</p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-download"></i> Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-header">
+                        <h3>Climate Change Debate</h3>
+                        <span class="result-date">Oct 5, 2025</span>
+                    </div>
+                    <div class="result-stats">
+                        <div class="stat">
+                            <span class="stat-label">Tone</span>
+                            <span class="stat-value confident">Confident</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Bias</span>
+                            <span class="stat-value high">High</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Fallacies</span>
+                            <span class="stat-value high">5 Found</span>
+                        </div>
+                    </div>
+                    <div class="result-summary">
+                        <p>Strong environmental bias detected with several instances of appeal to emotion and straw man arguments.</p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-download"></i> Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-header">
+                        <h3>Healthcare Reform Discussion</h3>
+                        <span class="result-date">Oct 3, 2025</span>
+                    </div>
+                    <div class="result-stats">
+                        <div class="stat">
+                            <span class="stat-label">Tone</span>
+                            <span class="stat-value persuasive">Persuasive</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Bias</span>
+                            <span class="stat-value moderate">Moderate</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Fallacies</span>
+                            <span class="stat-value moderate">4 Found</span>
+                        </div>
+                    </div>
+                    <div class="result-summary">
+                        <p>Moderately biased with effective persuasive techniques. Some instances of slippery slope and false dilemma fallacies.</p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-download"></i> Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-header">
+                        <h3>Technology Ethics Debate</h3>
+                        <span class="result-date">Sep 30, 2025</span>
+                    </div>
+                    <div class="result-stats">
+                        <div class="stat">
+                            <span class="stat-label">Tone</span>
+                            <span class="stat-value analytical">Analytical</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Bias</span>
+                            <span class="stat-value low">Low</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Fallacies</span>
+                            <span class="stat-value low">2 Found</span>
+                        </div>
+                    </div>
+                    <div class="result-summary">
+                        <p>Highly analytical with minimal bias. Well-reasoned arguments with only minor logical inconsistencies.</p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-download"></i> Download
+                        </button>
+                    </div>
+                </div>
+
+                <div class="result-card">
+                    <div class="result-header">
+                        <h3>Education Policy Forum</h3>
+                        <span class="result-date">Sep 28, 2025</span>
+                    </div>
+                    <div class="result-stats">
+                        <div class="stat">
+                            <span class="stat-label">Tone</span>
+                            <span class="stat-value neutral">Neutral</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Bias</span>
+                            <span class="stat-value moderate">Moderate</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Fallacies</span>
+                            <span class="stat-value moderate">3 Found</span>
+                        </div>
+                    </div>
+                    <div class="result-summary">
+                        <p>Balanced discussion with moderate institutional bias. Some appeal to authority and bandwagon fallacies present.</p>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-eye"></i> View Details
+                        </button>
+                        <button class="btn btn-secondary btn-small">
+                            <i class="fas fa-download"></i> Download
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="btn btn-secondary btn-small" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="page-numbers">
+                    <span class="page-number active">1</span>
+                    <span class="page-number">2</span>
+                    <span class="page-number">3</span>
+                    <span class="page-number">4</span>
+                    <span class="page-number">5</span>
+                </div>
+                <button class="btn btn-secondary btn-small">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Debate Analyzer</span>
+                    </div>
+                    <p>Advanced AI technology for comprehensive debate analysis. Detect bias, analyze tone, and identify logical fallacies with precision.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="analyzer.html">Analyzer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="api.html">API Reference</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI Debate Analyzer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+</body>
+</html>

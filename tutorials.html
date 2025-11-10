@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorials - AI Debate Analyzer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Debate Analyzer</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="analyzer.html">Analyzer</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-secondary">Sign In</button>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Tutorials & Guides</h1>
+            <p>Learn how to master the AI Debate Analyzer platform</p>
+        </div>
+    </section>
+
+    <!-- Tutorials Section -->
+    <section class="tutorials-section">
+        <div class="container">
+            <!-- Getting Started -->
+            <div class="tutorial-category">
+                <h2><i class="fas fa-rocket"></i> Getting Started</h2>
+                <div class="tutorial-grid">
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <h3>Quick Start Guide</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 5 minutes</p>
+                        <p>Learn the basics of using AI Debate Analyzer in under 5 minutes.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('quickstart')">
+                            Start Tutorial
+                        </button>
+                    </div>
+
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-keyboard"></i>
+                        </div>
+                        <h3>First Analysis</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 8 minutes</p>
+                        <p>Step-by-step guide to conducting your first debate analysis.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('firstanalysis')">
+                            Start Tutorial
+                        </button>
+                    </div>
+
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-cog"></i>
+                        </div>
+                        <h3>Interface Overview</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 10 minutes</p>
+                        <p>Comprehensive tour of all features and interface elements.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('interface')">
+                            Start Tutorial
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analysis Features -->
+            <div class="tutorial-category">
+                <h2><i class="fas fa-chart-line"></i> Analysis Features</h2>
+                <div class="tutorial-grid">
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-microphone-alt"></i>
+                        </div>
+                        <h3>Understanding Tone Analysis</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 12 minutes</p>
+                        <p>Deep dive into tone detection, sentiment analysis, and confidence metrics.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('tone')">
+                            Start Tutorial
+                        </button>
+                    </div>
+
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                        <h3>Bias Detection Explained</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 15 minutes</p>
+                        <p>Learn how our AI identifies different types of bias in debate content.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('bias')">
+                            Start Tutorial
+                        </button>
+                    </div>
+
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <h3>Logical Fallacies Guide</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 20 minutes</p>
+                        <p>Complete guide to all 15+ fallacy types detected by our system.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('fallacies')">
+                            Start Tutorial
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Advanced Topics -->
+            <div class="tutorial-category">
+                <h2><i class="fas fa-graduation-cap"></i> Advanced Topics</h2>
+                <div class="tutorial-grid">
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Multi-Speaker Analysis</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 18 minutes</p>
+                        <p>Track and compare multiple speakers in the same debate session.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('multispeaker')">
+                            Start Tutorial
+                        </button>
+                    </div>
+
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-file-export"></i>
+                        </div>
+                        <h3>Exporting Reports</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 10 minutes</p>
+                        <p>Learn to export analysis results in multiple formats for sharing.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('export')">
+                            Start Tutorial
+                        </button>
+                    </div>
+
+                    <div class="tutorial-card">
+                        <div class="tutorial-icon">
+                            <i class="fas fa-chart-pie"></i>
+                        </div>
+                        <h3>Interpreting Results</h3>
+                        <p class="tutorial-duration"><i class="fas fa-clock"></i> 25 minutes</p>
+                        <p>Master the art of reading and interpreting analysis results effectively.</p>
+                        <button class="btn btn-primary btn-small" onclick="openTutorial('interpret')">
+                            Start Tutorial
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video Tutorials -->
+            <div class="tutorial-category">
+                <h2><i class="fas fa-video"></i> Video Tutorials</h2>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play"></i>
+                            <span class="video-duration">5:32</span>
+                        </div>
+                        <h3>Platform Overview</h3>
+                        <p>Quick introduction to AI Debate Analyzer's main features</p>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play"></i>
+                            <span class="video-duration">8:15</span>
+                        </div>
+                        <h3>Advanced Analysis Techniques</h3>
+                        <p>Pro tips for getting the most accurate analysis results</p>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play"></i>
+                            <span class="video-duration">12:40</span>
+                        </div>
+                        <h3>Real-World Case Studies</h3>
+                        <p>Analyzing actual political and academic debates</p>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <i class="fas fa-play"></i>
+                            <span class="video-duration">6:20</span>
+                        </div>
+                        <h3>Tips & Best Practices</h3>
+                        <p>Expert recommendations for debate analysis</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ Section -->
+            <div class="tutorial-faq">
+                <h2><i class="fas fa-question-circle"></i> Frequently Asked Questions</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4>How accurate is the AI analysis?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Our AI models achieve 98% accuracy in tone detection and 95% accuracy in fallacy identification, trained on thousands of real debate transcripts. Results are continuously validated against expert human analysis.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4>What types of debates can I analyze?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>You can analyze political debates, academic discussions, business negotiations, legal arguments, and any text-based discourse. The system works best with structured arguments and complete sentences.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4>Can I analyze live debates?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! You can paste text in real-time or use our voice input feature (coming soon) to transcribe and analyze live debates as they happen.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4>How do I interpret the bias score?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Bias scores range from 0-100. Low (0-30) indicates neutral language, Moderate (31-60) shows some bias indicators, and High (61-100) suggests strong partisan language or selective framing.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <div class="faq-question" onclick="toggleFAQ(this)">
+                            <h4>Can I export my analysis results?</h4>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! Export results in PDF, CSV, JSON, or plain text format. All exports include comprehensive analysis data, visualizations, and recommendations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Debate Analyzer</span>
+                    </div>
+                    <p>Advanced AI technology for comprehensive debate analysis. Detect bias, analyze tone, and identify logical fallacies with precision.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="analyzer.html">Analyzer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="api.html">API Reference</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI Debate Analyzer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+        function openTutorial(type) {
+            NotificationSystem.info('Opening ' + type + ' tutorial...');
+            // Tutorial content would be loaded here
+        }
+
+        function toggleFAQ(element) {
+            const faqItem = element.closest('.faq-item');
+            const answer = faqItem.querySelector('.faq-answer');
+            const icon = element.querySelector('i');
+
+            faqItem.classList.toggle('active');
+
+            if (faqItem.classList.contains('active')) {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            } else {
+                answer.style.maxHeight = '0';
+                icon.style.transform = 'rotate(0)';
+            }
+        }
+    </script>
+</body>
+</html>

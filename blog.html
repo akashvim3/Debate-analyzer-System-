@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - AI Debate Analyzer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Debate Analyzer</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="features.html">Features</a></li>
+                    <li><a href="analyzer.html">Analyzer</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="dashboard.html">Dashboard</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <button class="btn btn-secondary">Sign In</button>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Blog & Insights</h1>
+            <p>Stay updated with the latest in debate analysis and AI technology</p>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog-section">
+        <div class="container">
+            <div class="blog-filters">
+                <button class="filter-btn active" data-category="all">All Posts</button>
+                <button class="filter-btn" data-category="ai">AI & Technology</button>
+                <button class="filter-btn" data-category="analysis">Analysis Tips</button>
+                <button class="filter-btn" data-category="research">Research</button>
+                <button class="filter-btn" data-category="updates">Updates</button>
+            </div>
+
+            <!-- Featured Post -->
+            <div class="featured-post">
+                <div class="featured-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <span class="featured-badge">Featured</span>
+                </div>
+                <div class="featured-content">
+                    <div class="post-meta">
+                        <span class="post-category">AI & Technology</span>
+                        <span class="post-date"><i class="fas fa-calendar"></i> October 10, 2025</span>
+                        <span class="post-read-time"><i class="fas fa-clock"></i> 8 min read</span>
+                    </div>
+                    <h2>The Future of AI in Political Debate Analysis</h2>
+                    <p>Exploring how artificial intelligence is revolutionizing the way we understand and evaluate political discourse. From sentiment analysis to logical reasoning detection, AI tools are providing unprecedented insights into debate quality and argumentation patterns.</p>
+                    <button class="btn btn-primary">Read More <i class="fas fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Blog Grid -->
+            <div class="blog-grid">
+                <article class="blog-card" data-category="analysis">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Analysis Tips</span>
+                            <span class="post-date">Oct 8, 2025</span>
+                        </div>
+                        <h3>10 Common Logical Fallacies in Modern Debates</h3>
+                        <p>Learn to identify the most frequent argumentative errors that weaken debate positions and how to avoid them in your own discourse.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="research">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-microscope"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Research</span>
+                            <span class="post-date">Oct 5, 2025</span>
+                        </div>
+                        <h3>Research Paper: Bias Detection Accuracy in NLP Models</h3>
+                        <p>Our latest research findings on improving bias detection algorithms using transformer-based language models.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="ai">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">AI & Technology</span>
+                            <span class="post-date">Oct 3, 2025</span>
+                        </div>
+                        <h3>How Machine Learning Detects Tone in Speech</h3>
+                        <p>A deep dive into the algorithms and neural networks that power our tone detection feature.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="updates">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Updates</span>
+                            <span class="post-date">Oct 1, 2025</span>
+                        </div>
+                        <h3>New Features: Multi-Speaker Analysis</h3>
+                        <p>Announcing our latest update that allows you to track and compare multiple speakers in a single debate session.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="analysis">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-balance-scale"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Analysis Tips</span>
+                            <span class="post-date">Sep 28, 2025</span>
+                        </div>
+                        <h3>Understanding Political Bias in Media</h3>
+                        <p>A comprehensive guide to recognizing and measuring political bias in news coverage and debate reporting.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="research">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Research</span>
+                            <span class="post-date">Sep 25, 2025</span>
+                        </div>
+                        <h3>Case Study: Analyzing Presidential Debates 2024</h3>
+                        <p>Detailed analysis of tone, bias, and argumentative strategies used in recent presidential debates.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="ai">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">AI & Technology</span>
+                            <span class="post-date">Sep 22, 2025</span>
+                        </div>
+                        <h3>Natural Language Processing: The Future of Debate</h3>
+                        <p>Exploring how NLP technology is transforming our understanding of human communication and argumentation.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="updates">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Updates</span>
+                            <span class="post-date">Sep 20, 2025</span>
+                        </div>
+                        <h3>Platform Milestone: 10,000 Analyses Completed</h3>
+                        <p>Celebrating our community's growth and the insights gained from analyzing thousands of debates worldwide.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-category="analysis">
+                    <div class="blog-image">
+                        <div class="image-placeholder">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="post-meta">
+                            <span class="post-category">Analysis Tips</span>
+                            <span class="post-date">Sep 18, 2025</span>
+                        </div>
+                        <h3>Best Practices for Academic Debate Analysis</h3>
+                        <p>Essential guidelines for students and educators using AI tools in academic debate competitions.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="btn btn-secondary btn-small" disabled>
+                    <i class="fas fa-chevron-left"></i> Previous
+                </button>
+                <div class="page-numbers">
+                    <span class="page-number active">1</span>
+                    <span class="page-number">2</span>
+                    <span class="page-number">3</span>
+                    <span class="page-number">4</span>
+                </div>
+                <button class="btn btn-secondary btn-small">
+                    Next <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get the latest insights, updates, and analysis tips delivered to your inbox</p>
+                <form class="newsletter-form">
+                    <label>
+                        <input type="email" placeholder="Enter your email" required>
+                    </label>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-brain"></i>
+                        <span>AI Debate Analyzer</span>
+                    </div>
+                    <p>Advanced AI technology for comprehensive debate analysis. Detect bias, analyze tone, and identify logical fallacies with precision.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="features.html">Features</a></li>
+                        <li><a href="analyzer.html">Analyzer</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="documentation.html">Documentation</a></li>
+                        <li><a href="api.html">API Reference</a></li>
+                        <li><a href="tutorials.html">Tutorials</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="help.html">Help Center</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 AI Debate Analyzer. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/utils.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/blog.js"></script>
+</body>
+</html>
