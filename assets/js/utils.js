@@ -1,4 +1,4 @@
-/ Utility Functions for AI Debate Analyzer
+/* Utility Functions for AI Debate Analyzer */
 
 // Local Storage Management
 const StorageManager = {
@@ -64,7 +64,7 @@ const TextUtils = {
     cleanText(text) {
         return text
             .trim()
-            .replace(/s+/g, ' ')
+            .replace(/\s+/g, ' ')
             .replace(/[^ws.,!?;:'"-]/g, '');
     },
 
@@ -78,12 +78,12 @@ const TextUtils = {
 
     // Count words
     countWords(text) {
-        return text.split(/s+/).filter(w => w.length > 0).length;
+        return text.split(/\s+/).filter(w => w.length > 0).length;
     },
 
     // Get word frequency
     getWordFrequency(text) {
-        const words = text.toLowerCase().split(/s+/);
+        const words = text.toLowerCase().split(/\s+/);
         const frequency = {};
 
         words.forEach(word => {
@@ -126,8 +126,7 @@ const ExportUtils = {
 
     // Export as CSV
     exportCSV(data, filename = 'analysis.csv') {
-        let csv = 'Metric,Value
-';
+        let csv = 'Metric,Value\n';
 
         // Tone data
         if (data.tone) {
@@ -167,11 +166,8 @@ const ExportUtils = {
 
     // Export as Text
     exportText(data, filename = 'analysis.txt') {
-        let text = 'AI DEBATE ANALYZER - ANALYSIS REPORT
-';
-        text += '=' .repeat(50) + '
-
-';
+        let text = 'AI DEBATE ANALYZER - ANALYSIS REPORT\n';
+        text += '=' .repeat(50) + '\n\n';
 
         text += `Date: ${new Date().toLocaleString()}
 `;
@@ -179,10 +175,8 @@ const ExportUtils = {
 
 `;
 
-        text += 'TONE ANALYSIS
-';
-        text += '-'.repeat(50) + '
-';
+        text += 'TONE ANALYSIS\n';
+        text += '-'.repeat(50) + '\n';
         if (data.tone) {
             text += `Overall Tone: ${data.tone.overallTone}
 `;
@@ -197,10 +191,8 @@ const ExportUtils = {
 `;
         }
 
-        text += 'BIAS DETECTION
-';
-        text += '-'.repeat(50) + '
-';
+        text += 'BIAS DETECTION\n';
+        text += '-'.repeat(50) + '\n';
         if (data.bias) {
             text += `Bias Level: ${data.bias.level}
 `;
@@ -209,10 +201,8 @@ const ExportUtils = {
 `;
         }
 
-        text += 'LOGICAL FALLACIES
-';
-        text += '-'.repeat(50) + '
-';
+        text += 'LOGICAL FALLACIES\n';
+        text += '-'.repeat(50) + '\n';
         if (data.fallacies && data.fallacies.length > 0) {
             data.fallacies.forEach((f, i) => {
                 text += `${i + 1}. ${f.name}
@@ -224,9 +214,7 @@ const ExportUtils = {
 `;
             });
         } else {
-            text += 'No fallacies detected.
-
-';
+            text += 'No fallacies detected.\n\n';
         }
 
         const blob = new Blob([text], { type: 'text/plain' });
@@ -345,7 +333,7 @@ const ValidationUtils = {
             .replace(/>/g, '&gt;')
             .replace(/"/g, '&quot;')
             .replace(/'/g, '&#x27;')
-            .replace(///g, '&#x2F;');
+            .replace(/\\/g, '&#x2F;');
     }
 };
 

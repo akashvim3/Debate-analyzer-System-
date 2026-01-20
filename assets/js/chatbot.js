@@ -89,7 +89,7 @@ class DebateAnalyzerChatbot {
 
                     <!-- Footer -->
                     <div class="chatbot-footer">
-                        <small>Powered by AI • <a href="privacy.html">Privacy Policy</a></small>
+                        <small>Powered by AI • <a href="privacy.html">Privacy Policy</a> • <a href="#" onclick="document.getElementById('chatbot-window').remove(); return false;">Close Widget</a></small>
                     </div>
                 </div>
             </div>
@@ -257,13 +257,7 @@ class DebateAnalyzerChatbot {
 
         if (lowerMessage.includes('price') || lowerMessage.includes('pricing') || lowerMessage.includes('cost')) {
             return {
-                text: "We offer three plans:
-
-• Free: 10 analyses/month, basic features
-• Premium ($9.99/mo): Unlimited analyses, advanced features
-• Enterprise: Custom pricing, API access
-
-Which plan interests you?",
+                text: "We offer three plans:\n\n• Free: 10 analyses/month, basic features\n• Premium ($9.99/mo): Unlimited analyses, advanced features\n• Enterprise: Custom pricing, API access\n\nWhich plan interests you?",
                 options: [
                     { label: "View Full Pricing", action: "pricing" },
                     { label: "Start Free Trial", action: "trial" }
@@ -273,13 +267,7 @@ Which plan interests you?",
 
         if (lowerMessage.includes('support') || lowerMessage.includes('help') || lowerMessage.includes('problem')) {
             return {
-                text: "I'm here to help! You can:
-
-• Check our Help Center for guides
-• Contact support via email
-• Schedule a call with our team
-
-What kind of support do you need?",
+                text: "I'm here to help! You can:\n\n• Check our Help Center for guides\n• Contact support via email\n• Schedule a call with our team\n\nWhat kind of support do you need?",
                 options: [
                     { label: "Help Center", action: "help" },
                     { label: "Contact Support", action: "contact" }
@@ -299,15 +287,7 @@ What kind of support do you need?",
 
         if (lowerMessage.includes('feature') || lowerMessage.includes('can you')) {
             return {
-                text: "Our platform offers:
-
-✓ Tone Analysis (confidence, aggression, persuasiveness)
-✓ Bias Detection (political lean, loaded language)
-✓ Fallacy Recognition (15+ types)
-✓ Real-time Analysis
-✓ Export Reports (PDF, CSV)
-
-Want to explore these features?",
+                text: "Our platform offers:\n\n✓ Tone Analysis (confidence, aggression, persuasiveness)\n✓ Bias Detection (political lean, loaded language)\n✓ Fallacy Recognition (15+ types)\n✓ Real-time Analysis\n✓ Export Reports (PDF, CSV)\n\nWant to explore these features?",
                 options: [
                     { label: "View Features", action: "features" },
                     { label: "Try Demo", action: "analyzer" }
@@ -333,14 +313,7 @@ Want to explore these features?",
 
         // Default response
         return {
-            text: "I understand you're asking about: "" + message + "". I can help you with:
-
-• Using the debate analyzer
-• Understanding features
-• Pricing and plans
-• Technical support
-
-What would you like to know more about?",
+            text: "I understand you're asking about: \"" + message + "\". I can help you with:\n\n• Using the debate analyzer\n• Understanding features\n• Pricing and plans\n• Technical support\n\nWhat would you like to know more about?",
             options: [
                 { label: "How It Works", action: "howto" },
                 { label: "Pricing", action: "pricing" },

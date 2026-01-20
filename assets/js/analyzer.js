@@ -120,7 +120,7 @@ function performAnalysis(text) {
 // Tone
 function analyzeTone(text) {
   const lower = text.toLowerCase();
-  const words = Math.max(1, text.trim().split(/s+/).length);
+  const words = Math.max(1, text.trim().split(/\s+/).length);
   const sentences = text.split(/[.!?]+/).filter(s => s.trim().length > 0).length;
   const exclamations = (text.match(/!/g) || []).length;
   const questions = (text.match(/?/g) || []).length;
